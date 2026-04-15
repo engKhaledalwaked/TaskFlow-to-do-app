@@ -1,0 +1,291 @@
+{
+  "@@locale": "en",
+  
+  "appName": "Todo App",
+  
+  "settings": "Settings",
+  "profile": "Profile",
+  "about": "About",
+  "habits": "Habits",
+  "tasks": "Tasks",
+  "myDay": "My Day",
+  "calendar": "Calendar",
+  "noTasksOnDate": "No tasks on this date",
+  
+  "appearance": "Appearance",
+  "darkMode": "Dark Mode",
+  "currentlyDarkTheme": "Currently using dark theme",
+  "currentlyLightTheme": "Currently using light theme",
+  
+  "notifications": "Notifications",
+  "taskReminders": "Task Reminders",
+  "getNotifiedWhenDue": "Get notified when tasks are due",
+  "reminderTime": "Reminder Time",
+  "minutesBefore": "minutes before",
+  "minutesBeforeTask": "15 minutes before task",
+  "testNotification": "Test Notification",
+  "tapToTest": "Tap to test if notifications work",
+  "notificationsEnabled": "Notifications enabled",
+  "notificationsDisabled": "Notifications disabled",
+  "permissionDenied": "Permission denied",
+  "testNotificationSent": "Test notification sent!",
+  "comingSoon": "Coming soon!",
+  "cannotSelectPastTime": "Cannot select a time in the past",
+  
+  "appVersion": "App Version",
+  "developer": "Developer",
+  "developerName": "Khaled",
+  
+  "yourStatistics": "Your Statistics",
+  "totalTasks": "Total Tasks",
+  "completed": "Completed",
+  "pending": "Pending",
+  "completionRate": "Completion Rate",
+  
+  "changePhoto": "Change Photo",
+  "chooseFromGallery": "Choose from Gallery",
+  "removePhoto": "Remove Photo",
+  "editName": "Edit Name",
+  "enterYourName": "Enter your name",
+  "editHobby": "Edit Hobby/Job",
+  "enterYourHobby": "Enter your hobby or job",
+  "addHobby": "Add your hobby or job",
+  "openSettings": "Please open settings to grant access to photos",
+  
+  "addTask": "Add Task",
+  "updateTask": "Update Task",
+  "title": "Title",
+  "description": "Description",
+  "enterTitle": "Enter your task title",
+  "enterDescription": "Enter your task description",
+  "save": "Save",
+  "delete": "Delete",
+  "cancel": "Cancel",
+  "add": "Add",
+  "edit": "Edit",
+  
+  "myTasks": "My Tasks",
+  "tasksCounter": "{done} of {total} tasks",
+  "@tasksCounter": {
+    "placeholders": {
+      "done": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  
+  "noTasksYet": "No tasks yet",
+  "startAddingTasks": "Start adding your tasks!",
+  "addYourFirstTask": "Add Your First Task",
+  "tasksForToday": "tasks for today",
+  "allTasksCompleted": "All tasks completed! 🎉",
+  "noTasksForToday": "No tasks for today",
+  
+  "recurrence": "Recurrence",
+  "none": "None",
+  "daily": "Daily",
+  "weekly": "Weekly",
+  "monthly": "Monthly",
+  
+  "reminder": "Reminder",
+  "notify15MinBefore": "Notify 15 min before",
+  "noReminderSet": "No reminder set",
+  "enableReminders": "Enable Reminders",
+  "enableRemindersDesc": "To send you reminders 15 minutes before your tasks, we need permission to show notifications.\n\nWould you like to enable this?",
+  "enable": "Enable",
+  "notNow": "Not Now",
+  "permissionRequired": "Permission Required",
+  "notificationsDisabledDesc": "Notifications are disabled. To enable reminders:\n\n1. Open your phone Settings\n2. Go to Apps → Todo App\n3. Enable Notifications",
+  "ok": "OK",
+  
+  "subtasks": "Subtasks",
+  "addSubtask": "Add subtask...",
+  "noSubtasks": "No subtasks",
+  
+  "newHabit": "New Habit",
+  "habitName": "Habit name",
+  "habitNameHint": "e.g., Drink water",
+  "chooseEmoji": "Choose an emoji:",
+  "goalDaysOptional": "Goal (days) - optional",
+  "goalDaysHint": "e.g., 30, 60, 90",
+  "noHabitsYet": "No habits yet",
+  "startBuildingHabits": "Start building good habits today!",
+  "addYourFirstHabit": "Add Your First Habit",
+  "today": "Today",
+  "bestStreak": "Best Streak",
+  "currentStreak": "Current Streak",
+  "thisWeek": "This Week",
+  "thisMonth": "This Month",
+  "daysRemaining": "{days} days remaining. Keep going! 💪",
+  "@daysRemaining": {
+    "placeholders": {
+      "days": {"type": "int"}
+    }
+  },
+  "dayStreak": "{days} day streak",
+  "@dayStreak": {
+    "placeholders": {
+      "days": {"type": "int"}
+    }
+  },
+  "percentThisWeek": "{percent}% this week",
+  "@percentThisWeek": {
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "goalProgress": "Goal Progress",
+  "achieved": "🎉 Achieved!",
+  "totalDays": "Total Days",
+  "daysTracking": "Days Tracking",
+  "overallRate": "Overall Rate",
+  "markAsDone": "Mark as Done",
+  "completedToday": "Completed Today!",
+  "editHabit": "Edit Habit",
+  "deleteHabit": "Delete Habit",
+  "deleteHabitConfirm": "Are you sure you want to delete \"{title}\"? This action cannot be undone.",
+  "@deleteHabitConfirm": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "started": "Started {date}",
+  "@started": {
+    "placeholders": {
+      "date": {"type": "String"}
+    }
+  },
+  
+  "notificationTitle": "⏰ Coming Up Soon!",
+  "notificationBody": "📝 \"{title}\" starts in 15 minutes. Get ready! 💪",
+  "@notificationBody": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "notificationTitleSoon": "⚡ Task Starting Soon!",
+  "notificationBodySoon": "📝 \"{title}\" starts in {minutes} minutes. Hurry! 🏃",
+  "@notificationBodySoon": {
+    "placeholders": {
+      "title": {"type": "String"},
+      "minutes": {"type": "int"}
+    }
+  },
+  "testNotificationTitle": "🎉 Notifications Working!",
+  "testNotificationBody": "✅ Great! You will receive reminders 15 min before your tasks. Stay productive! 🚀",
+  
+  "deleteAllTasks": "Delete All Tasks",
+  "search": "Search...",
+  "fillAllFields": "Please fill all fields",
+  
+  "flutterDeveloper": "Flutter Developer",
+  
+  "quote1": "💪 You're building something great, one day at a time!",
+  "quote2": "🔥 Every day you show up, you become stronger!",
+  "quote3": "🌟 Small steps lead to big changes. Keep going!",
+  "quote4": "🚀 Your future self will thank you for this!",
+  "quote5": "💎 Consistency is the key to success!",
+  "quote6": "🎯 Stay focused, stay committed, stay unstoppable!",
+  "quote7": "⭐ You're doing amazing! Don't stop now!",
+  "quote8": "🌈 Progress, not perfection. You're on the right track!",
+  "quote9": "💥 Champions are made by the battles they win every day!",
+  "quote10": "🏆 Winners never quit, and you're a winner!",
+  "quote11": "🌱 Growth takes time. Trust the process!",
+  "quote12": "⚡ Your determination is your superpower!",
+  "quote13": "🎖️ Discipline today, success tomorrow!",
+  "quote14": "🌻 Bloom where you are planted. You're growing!",
+  "quote15": "🔑 The secret to success? Never give up!",
+  "quote16": "🧗 Every mountain top is within reach if you keep climbing!",
+  "quote17": "🌊 Be like water - persistent and unstoppable!",
+  "quote18": "🦋 Transformation happens one day at a time!",
+  "quote19": "🌅 Every sunrise is a new chance to succeed!",
+  "quote20": "🎨 You are the artist of your own life!",
+  "quote21": "⚡ You have the power to change your life!",
+  "quote22": "🔥 Ignite your passion and watch yourself soar!",
+  "quote23": "💫 Believe in yourself - you're capable of amazing things!",
+  "quote24": "🌠 Dream big, work hard, stay humble!",
+  "quote25": "🎪 Life is a circus - make it a spectacular show!",
+  "quote26": "🎭 Play your role with passion and purpose!",
+  "quote27": "🎬 Action speaks louder than words. Keep acting!",
+  "quote28": "🎯 Aim for the stars, land on the moon!",
+  "quote29": "🏅 Gold medals are forged through daily practice!",
+  "quote30": "🎸 Rock your habits like a superstar!",
+  "quote31": "🧠 Your mindset determines your success!",
+  "quote32": "❤️ Love the process, embrace the journey!",
+  "quote33": "😊 A positive attitude attracts positive results!",
+  "quote34": "🌞 Be the sunshine in your own life!",
+  "quote35": "🦁 Be brave, be bold, be unstoppable!",
+  "quote36": "🦅 Soar above your limitations!",
+  "quote37": "🐺 Embrace the wolf within - hungry and focused!",
+  "quote38": "🦊 Be smart, be strategic, be successful!",
+  "quote39": "🐝 Busy bees build beautiful things!",
+  "quote40": "🦉 Wisdom comes from consistent action!",
+  "quote41": "🏰 Build your empire one brick at a time!",
+  "quote42": "💰 Invest in yourself - it pays the best interest!",
+  "quote43": "📈 Your growth chart is going up!",
+  "quote44": "🎓 Every habit is a lesson in discipline!",
+  "quote45": "📚 Knowledge + Action = Transformation!",
+  "quote46": "🔧 You're engineering your best self!",
+  "quote47": "⏰ Time invested in habits is never wasted!",
+  "quote48": "🎁 Each day is a gift - unwrap it with purpose!",
+  "quote49": "🌍 You're making the world better, starting with you!",
+  "quote50": "✨ Shine bright, you magnificent human!",
+  
+  "habitReminderTitle": "🔔 Habit Reminder",
+  "habitReminderBody": "{emoji} Time for \"{title}\"! {quote}",
+  "@habitReminderBody": {
+    "placeholders": {
+      "emoji": {"type": "String"},
+      "title": {"type": "String"},
+      "quote": {"type": "String"}
+    }
+  },
+  "habitReminders": "Habit Reminders",
+  "habitRemindersDesc": "Get reminded every 4 hours",
+  "habitRemindersEnabled": "Habit reminders enabled",
+  "habitRemindersDisabled": "Habit reminders disabled",
+  
+  "language": "Language",
+  "english": "English",
+  "arabic": "العربية",
+  
+  "categories": "Categories",
+  "category": "Category",
+  "allCategories": "All",
+  "work": "Work",
+  "personal": "Personal",
+  "shopping": "Shopping",
+  "health": "Health",
+  "education": "Education",
+  "addCategory": "Add Category",
+  "editCategory": "Edit Category",
+  "deleteCategory": "Delete Category",
+  "deleteCategoryConfirm": "Are you sure you want to delete \"{name}\"? Tasks in this category will become uncategorized.",
+  "@deleteCategoryConfirm": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "fillAllFields": "Please fill all fields",
+  "categoryName": "Category Name",
+  "categoryColor": "Color",
+  "categoryIcon": "Icon",
+  "selectCategory": "Select a category",
+  "noCategory": "No Category",
+  "manageCategories": "Manage Categories",
+  "categoryCreated": "Category created",
+  "categoryUpdated": "Category updated",
+  "categoryDeleted": "Category deleted",
+  "priority": "Priority",
+  "priorityUrgent": "Urgent",
+  "priorityHigh": "High",
+  "priorityMedium": "Medium",
+  "priorityLow": "Low",
+  
+  "atTimeOfEvent": "At time of event",
+  "noReminder": "No Reminder",
+  "hourBefore": "hour before",
+  "hoursBefore": "hours before",
+  "hoursAnd": "hours and",
+  "custom": "Custom",
+  "customReminder": "Custom Reminder"
+}
